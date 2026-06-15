@@ -1,0 +1,25 @@
+{
+  "pathsToIds" : {
+    "\/RealityKitContent\/Sources\/RealityKitContent\/RealityKitContent.rkassets\/HandRigging.usda" : "D8666FD3-B923-4D67-818E-346730AB78A8",
+    "\/RealityKitContent\/Sources\/RealityKitContent\/RealityKitContent.rkassets\/Instrument_Test.usda" : "D0FAD304-CBC0-4BDE-B8B3-D7487B244C80",
+    "\/RealityKitContent\/Sources\/RealityKitContent\/RealityKitContent.rkassets\/TubeTest.usda" : "C4A5508F-0FB7-4B4E-B61B-54F2B657AAAB",
+    "RealityKitContent\/Sources\/RealityKitContent\/RealityKitContent.rkassets\/HandRigging.usda" : "E5CA477D-9A55-4D6D-A0E4-026D0D225352",
+    "RealityKitContent\/Sources\/RealityKitContent\/RealityKitContent.rkassets\/Immersive.usda" : "C6A7F375-BFE9-46E0-9EA6-1A6B150F43FD",
+    "RealityKitContent\/Sources\/RealityKitContent\/RealityKitContent.rkassets\/Instrument_Test.usda" : "2F09CD3A-CCFA-45EE-88C0-7649133012B1",
+    "RealityKitContent\/Sources\/RealityKitContent\/RealityKitContent.rkassets\/Instruments_usd\/Forceps_Straight_HP.usdc" : "29C52152-0615-443E-86F2-B255795047D8",
+    "RealityKitContent\/Sources\/RealityKitContent\/RealityKitContent.rkassets\/Instruments_usd\/Scissor_Suture.usdc" : "0C347BA7-6F67-4D60-93A9-F0C76FBEF513",
+    "RealityKitContent\/Sources\/RealityKitContent\/RealityKitContent.rkassets\/TubeTest.usda" : "692015EB-8B8D-4D52-A51A-897F91BE2C1F"
+  },
+  "projectID" : 3012894386505094022,
+  "uuidToIntID" : {
+    "0C347BA7-6F67-4D60-93A9-F0C76FBEF513" : -4819042514359685868,
+    "29C52152-0615-443E-86F2-B255795047D8" : 4681604874924906440,
+    "2F09CD3A-CCFA-45EE-88C0-7649133012B1" : 5832642554122869781,
+    "692015EB-8B8D-4D52-A51A-897F91BE2C1F" : 1377338026726771892,
+    "C4A5508F-0FB7-4B4E-B61B-54F2B657AAAB" : 3192048021572520132,
+    "C6A7F375-BFE9-46E0-9EA6-1A6B150F43FD" : 6948398906503526525,
+    "D0FAD304-CBC0-4BDE-B8B3-D7487B244C80" : 750655090959678590,
+    "D8666FD3-B923-4D67-818E-346730AB78A8" : 976234224739105889,
+    "E5CA477D-9A55-4D6D-A0E4-026D0D225352" : 1630426005405835689
+  }
+}
